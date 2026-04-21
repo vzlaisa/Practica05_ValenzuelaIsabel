@@ -9,17 +9,14 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.ElevatedButton
-import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
 
 @Composable
 fun PokemonMenuButton(
@@ -42,7 +39,7 @@ fun PokemonMenuButton(
         Image(
             painter = painterResource(id = imageRes),
             contentDescription = null,
-            modifier = Modifier.size(30.dp) // Controlamos el tamaño de la imagen
+            modifier = Modifier.size(30.dp)
         )
 
         Spacer(modifier = Modifier.width(10.dp))
@@ -50,7 +47,7 @@ fun PokemonMenuButton(
         Text(
             text = text,
             style = MaterialTheme.typography.bodyMedium,
-            fontWeight = FontWeight.Bold // Un toque extra de estilo
+            fontWeight = FontWeight.Bold
         )
     }
 }

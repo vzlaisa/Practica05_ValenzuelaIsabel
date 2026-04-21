@@ -113,7 +113,6 @@ fun BolsaScreen(
                     )
                 }
 
-
                 Spacer(modifier = Modifier.height(20.dp))
 
                 // Filtrar por nombre
@@ -199,6 +198,7 @@ fun BolsaScreen(
                 textAlign = TextAlign.Center,
                 modifier = Modifier.padding(30.dp))
         } else {
+            // Cargar pokemons
             LazyColumn(
                 verticalArrangement = Arrangement.spacedBy(8.dp),
                 contentPadding = PaddingValues(5.dp, 12.dp)

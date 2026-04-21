@@ -62,7 +62,7 @@ fun EditLevelSheet(
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.Center
             ) {
-                // Botón Bajar
+                // Botón bajar
                 IconButton(
                     onClick = { if (level > 1) level-- },
                     modifier = Modifier.background(Color(0xFFA0E8FD), CircleShape)
@@ -74,10 +74,10 @@ fun EditLevelSheet(
                     text = "$level",
                     modifier = Modifier.padding(horizontal = 30.dp),
                     style = MaterialTheme.typography.displaySmall,
-                    color = Color(0xfffe5150) // Rojo Pokémon
+                    color = Color(0xfffe5150)
                 )
 
-                // Botón Subir
+                // Botón subir
                 IconButton(
                     onClick = { if (level < 100) level++ },
                     modifier = Modifier.background(Color(0xFFA0E8FD), CircleShape)
